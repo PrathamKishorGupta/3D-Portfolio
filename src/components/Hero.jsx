@@ -18,7 +18,7 @@ const Hero = () => {
             <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-semibold tracking-wider my-8">
                 <span className="text-red-500">Hi</span> , I am
                 <br />
-                PRATHAM KISHOR GUPTA
+                <marquee>PRATHAM KISHOR GUPTA</marquee>
             </h1>
 
             {/* Description */}
